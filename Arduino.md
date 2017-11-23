@@ -2,7 +2,7 @@
 
 [Download the Arduino IDE](https://www.arduino.cc/en/Main/Software)
 
-# Arduino setup
+# arduino setup
 
 **file > Preferences**
 
@@ -23,6 +23,3 @@ url
 
 
 [Setup guide from esp8266](https://learn.sparkfun.com/tutorials/esp8266-thing-hookup-guide/installing-the-esp8266-arduino-addon)
-
-
-# Platformio
