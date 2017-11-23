@@ -1,3 +1,7 @@
+# download
+
+[Download the Arduino IDE](https://www.arduino.cc/en/Main/Software)
+
 # Arduino setup
 
 **file > Preferences**
