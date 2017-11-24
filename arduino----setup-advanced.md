@@ -45,7 +45,7 @@ int wifi_send_pkt_freedom(uint8 *buf, int len, bool sys_seq);
 
 **14** Paste these files here `packages` > `esp8266` > `hardware` > `esp8266` > `2.0.0` > `libraries` > `ESP8266WiFi` > `src`
 
-**15** Open `esp8266_deauther` > `esp8266_deauther.ino` in Arduino
+**15** Open by example `esp8266_deauther` > `esp8266_deauther.ino` in Arduino
 
 **16** Select your ESP8266 board at `Tools` > `Board` and the right port at `Tools` > `Port`  
 If no port shows up you may have to reinstall the drivers.
@@ -54,6 +54,5 @@ If no port shows up you may have to reinstall the drivers.
 
 **18** Upload!
 
-**Note:** If you use a 512kb version of the ESP8266, you will need to comment out a part of the mac vendor list in data.h. Otherwise it will use too much memory to fit on 512kb.  
 
-**Your ESP8266 Deauther is now ready!**
+Original from: https://github.com/spacehuhn/esp8266_deauther/blob/master/README.md
