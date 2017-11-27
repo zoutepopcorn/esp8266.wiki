@@ -102,3 +102,11 @@ If no port shows up you may have to reinstall the drivers.
 Original from: https://github.com/spacehuhn/esp8266_deauther/blob/master/README.md
 
 
+
+
+
+
+# Test display
+
+
+https://github.com/sparkfun/SparkFun_Micro_OLED_Arduino_Library/tree/master/src
