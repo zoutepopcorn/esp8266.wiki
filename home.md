@@ -109,3 +109,10 @@ Original from: https://github.com/spacehuhn/esp8266_deauther/blob/master/README.
 # Test display
 
 https://diyprojects.io/shield-oled-wemos-d1-mini-ssd1306-64x48-pixels-review-esp-easy-adafruit_ssd1306/#.Whxxj7ynGV4
+
+
+
+Install lib: 
+
+GFX
+DHT
