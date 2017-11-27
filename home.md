@@ -120,3 +120,13 @@ sparkfun micro oled breakout
 
 
 https://github.com/wemos/D1_mini_Examples/blob/master/examples/04.Shields/OLED_Shield/Use_SparkFun_Library/OLED_DrawBitmap_with_SparkFun/OLED_DrawBitmap_with_SparkFun.ino
+
+
+
+
+
+# WS2812 Wemos D1 mini
+
+Adafruit Neopixel lib install.
+
+http://www.esp8266learning.com/wemos-mini-ws2812b-example-2.php
