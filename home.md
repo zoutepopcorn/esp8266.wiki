@@ -114,3 +114,9 @@ https://diyprojects.io/shield-oled-wemos-d1-mini-ssd1306-64x48-pixels-review-esp
 
 Install lib: 
 sparkfun micro oled breakout
+
+
+
+
+
+https://github.com/wemos/D1_mini_Examples/blob/master/examples/04.Shields/OLED_Shield/Use_SparkFun_Library/OLED_DrawBitmap_with_SparkFun/OLED_DrawBitmap_with_SparkFun.ino
