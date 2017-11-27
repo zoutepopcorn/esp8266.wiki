@@ -113,6 +113,4 @@ https://diyprojects.io/shield-oled-wemos-d1-mini-ssd1306-64x48-pixels-review-esp
 
 
 Install lib: 
-
-GFX
-DHT
+sparkfun micro oled breakout
