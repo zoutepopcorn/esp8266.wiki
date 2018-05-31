@@ -65,6 +65,9 @@ url
 ![screenshot of arduino, opening folder path](https://raw.githubusercontent.com/spacehuhn/esp8266_deauther/master/screenshots/arduino_screenshot_2.JPG)
 
 **9** Go to `packages` > `esp8266` > `hardware` > `esp8266` > `2.0.0` > `tools` > `sdk` > `include`
+In arch folder was under 
+``` ~/.arduino15/..... ```
+
 
 **10** Open `user_interface.h` with a text editor
 
