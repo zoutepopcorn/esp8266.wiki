@@ -22,4 +22,13 @@ url
 **open blink.ino**
 
 
+## Comport selecteren
+
+
+
+
+
+[andere uitleg] (http://www.instructables.com/id/Programming-the-WeMos-Using-Arduino-SoftwareIDE/)
+
+
 [Setup guide from esp8266](https://learn.sparkfun.com/tutorials/esp8266-thing-hookup-guide/installing-the-esp8266-arduino-addon)
